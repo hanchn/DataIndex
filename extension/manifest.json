@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "CupsheIndex",
+  "description": "面向自建站的数据分析Chrome扩展，使用站点数据源（初期Mock）。",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "CupsheIndex",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "identity"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

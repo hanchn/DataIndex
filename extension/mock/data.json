@@ -1,0 +1,243 @@
+{
+  "site": {
+    "totalProducts": 128,
+    "ordersToday": 76,
+    "gmvToday": 15230,
+    "visitorsToday": 2380
+  },
+  "products": [
+    {
+      "id": "A1001",
+      "metrics": {
+        "price": 129,
+        "dailySales": 36,
+        "monthlySales": 820,
+        "conversionRate": 3.6,
+        "stock": 540,
+        "rating": 4.7,
+        "keywords": ["蓝牙耳机", "降噪", "运动", "长续航"],
+        "competitors": [
+          {"name": "X声学Pro", "price": 139, "sales": 28},
+          {"name": "Y Audio Lite", "price": 99, "sales": 42}
+        ],
+        "sources": [
+          {"channel": "搜索", "share": 40},
+          {"channel": "社交", "share": 35},
+          {"channel": "站内推荐", "share": 25}
+        ],
+        "audience": {
+          "gender": {"female": 58, "male": 42},
+          "age": [
+            {"range": "18-24", "share": 32},
+            {"range": "25-34", "share": 41},
+            {"range": "35-44", "share": 19},
+            {"range": "45+", "share": 8}
+          ]
+        },
+        "salesTrend": {
+          "last7Days": [
+            {"date": "11-21", "sales": 34},
+            {"date": "11-22", "sales": 36},
+            {"date": "11-23", "sales": 35},
+            {"date": "11-24", "sales": 37},
+            {"date": "11-25", "sales": 38},
+            {"date": "11-26", "sales": 36},
+            {"date": "11-27", "sales": 39}
+          ],
+          "last12Months": [
+            {"month": "2025-01", "sales": 720},
+            {"month": "2025-02", "sales": 680},
+            {"month": "2025-03", "sales": 740},
+            {"month": "2025-04", "sales": 760},
+            {"month": "2025-05", "sales": 800},
+            {"month": "2025-06", "sales": 780},
+            {"month": "2025-07", "sales": 810},
+            {"month": "2025-08", "sales": 830},
+            {"month": "2025-09", "sales": 820},
+            {"month": "2025-10", "sales": 840},
+            {"month": "2025-11", "sales": 860},
+            {"month": "2025-12", "sales": 880}
+          ]
+        },
+        "annual": {"year": 2025, "totalSales": 9500, "revenue": 128000},
+        "yoy": {"sales": 12.5, "revenue": 10.2},
+        "mom": {"sales": 2.8, "revenue": 3.1}
+      }
+    },
+    {
+      "id": "B2002",
+      "metrics": {
+        "price": 59,
+        "dailySales": 120,
+        "monthlySales": 3200,
+        "conversionRate": 5.2,
+        "stock": 1200,
+        "rating": 4.5,
+        "keywords": ["手机壳", "防摔", "透明", "轻薄"],
+        "competitors": [
+          {"name": "ClearShield", "price": 49, "sales": 140},
+          {"name": "CaseMax", "price": 69, "sales": 90}
+        ],
+        "sources": [
+          {"channel": "搜索", "share": 52},
+          {"channel": "社交", "share": 28},
+          {"channel": "站内推荐", "share": 20}
+        ],
+        "audience": {
+          "gender": {"female": 46, "male": 54},
+          "age": [
+            {"range": "18-24", "share": 29},
+            {"range": "25-34", "share": 38},
+            {"range": "35-44", "share": 23},
+            {"range": "45+", "share": 10}
+          ]
+        },
+        "salesTrend": {
+          "last7Days": [
+            {"date": "11-21", "sales": 118},
+            {"date": "11-22", "sales": 121},
+            {"date": "11-23", "sales": 122},
+            {"date": "11-24", "sales": 119},
+            {"date": "11-25", "sales": 123},
+            {"date": "11-26", "sales": 120},
+            {"date": "11-27", "sales": 124}
+          ],
+          "last12Months": [
+            {"month": "2025-01", "sales": 2800},
+            {"month": "2025-02", "sales": 2600},
+            {"month": "2025-03", "sales": 3000},
+            {"month": "2025-04", "sales": 3100},
+            {"month": "2025-05", "sales": 3200},
+            {"month": "2025-06", "sales": 3300},
+            {"month": "2025-07", "sales": 3400},
+            {"month": "2025-08", "sales": 3500},
+            {"month": "2025-09", "sales": 3550},
+            {"month": "2025-10", "sales": 3600},
+            {"month": "2025-11", "sales": 3650},
+            {"month": "2025-12", "sales": 3700}
+          ]
+        },
+        "annual": {"year": 2025, "totalSales": 40000, "revenue": 235000},
+        "yoy": {"sales": 18.7, "revenue": 15.4},
+        "mom": {"sales": 1.6, "revenue": 1.2}
+      }
+    },
+    {
+      "id": "C3003",
+      "metrics": {
+        "price": 299,
+        "dailySales": 8,
+        "monthlySales": 210,
+        "conversionRate": 2.1,
+        "stock": 80,
+        "rating": 4.8,
+        "keywords": ["智能台灯", "护眼", "调光", "Type-C"],
+        "competitors": [
+          {"name": "LightPro S", "price": 329, "sales": 6},
+          {"name": "BrightEase", "price": 279, "sales": 10}
+        ],
+        "sources": [
+          {"channel": "搜索", "share": 34},
+          {"channel": "社交", "share": 22},
+          {"channel": "站内推荐", "share": 44}
+        ],
+        "audience": {
+          "gender": {"female": 55, "male": 45},
+          "age": [
+            {"range": "18-24", "share": 21},
+            {"range": "25-34", "share": 37},
+            {"range": "35-44", "share": 28},
+            {"range": "45+", "share": 14}
+          ]
+        },
+        "salesTrend": {
+          "last7Days": [
+            {"date": "11-21", "sales": 7},
+            {"date": "11-22", "sales": 8},
+            {"date": "11-23", "sales": 9},
+            {"date": "11-24", "sales": 8},
+            {"date": "11-25", "sales": 7},
+            {"date": "11-26", "sales": 8},
+            {"date": "11-27", "sales": 9}
+          ],
+          "last12Months": [
+            {"month": "2025-01", "sales": 180},
+            {"month": "2025-02", "sales": 170},
+            {"month": "2025-03", "sales": 190},
+            {"month": "2025-04", "sales": 200},
+            {"month": "2025-05", "sales": 210},
+            {"month": "2025-06", "sales": 220},
+            {"month": "2025-07", "sales": 230},
+            {"month": "2025-08", "sales": 240},
+            {"month": "2025-09", "sales": 215},
+            {"month": "2025-10", "sales": 205},
+            {"month": "2025-11", "sales": 210},
+            {"month": "2025-12", "sales": 220}
+          ]
+        },
+        "annual": {"year": 2025, "totalSales": 2500, "revenue": 65000},
+        "yoy": {"sales": 9.3, "revenue": 7.8},
+        "mom": {"sales": -1.2, "revenue": -0.8}
+      }
+    }
+    ,
+    {
+      "id": "CUPSHE001",
+      "metrics": {
+        "price": 79,
+        "dailySales": 56,
+        "monthlySales": 1450,
+        "conversionRate": 4.1,
+        "stock": 760,
+        "rating": 4.6,
+        "keywords": ["泳装", "比基尼", "夏季", "速干"],
+        "competitors": [
+          {"name": "BeachWave", "price": 69, "sales": 80},
+          {"name": "SunnySuit", "price": 89, "sales": 48}
+        ],
+        "sources": [
+          {"channel": "搜索", "share": 27},
+          {"channel": "社交", "share": 48},
+          {"channel": "站内推荐", "share": 25}
+        ],
+        "audience": {
+          "gender": {"female": 76, "male": 24},
+          "age": [
+            {"range": "18-24", "share": 33},
+            {"range": "25-34", "share": 44},
+            {"range": "35-44", "share": 17},
+            {"range": "45+", "share": 6}
+          ]
+        },
+        "salesTrend": {
+          "last7Days": [
+            {"date": "11-21", "sales": 54},
+            {"date": "11-22", "sales": 55},
+            {"date": "11-23", "sales": 57},
+            {"date": "11-24", "sales": 56},
+            {"date": "11-25", "sales": 58},
+            {"date": "11-26", "sales": 56},
+            {"date": "11-27", "sales": 59}
+          ],
+          "last12Months": [
+            {"month": "2025-01", "sales": 1200},
+            {"month": "2025-02", "sales": 1150},
+            {"month": "2025-03", "sales": 1300},
+            {"month": "2025-04", "sales": 1350},
+            {"month": "2025-05", "sales": 1400},
+            {"month": "2025-06", "sales": 1500},
+            {"month": "2025-07", "sales": 1600},
+            {"month": "2025-08", "sales": 1700},
+            {"month": "2025-09", "sales": 1650},
+            {"month": "2025-10", "sales": 1680},
+            {"month": "2025-11", "sales": 1720},
+            {"month": "2025-12", "sales": 1750}
+          ]
+        },
+        "annual": {"year": 2025, "totalSales": 18000, "revenue": 142000},
+        "yoy": {"sales": 22.4, "revenue": 19.6},
+        "mom": {"sales": 2.3, "revenue": 1.9}
+      }
+    }
+  ]
+}
